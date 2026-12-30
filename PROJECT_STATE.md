@@ -2,8 +2,10 @@
 
 ## Remote checkpoint and verification
 
+- Workflow: 1.2.1; remote ref: `refs/heads/master`. This documentation migration does not change implementation or acceptance status. Existing branch-specific status and pending work remain authoritative. Resume an explicit EXIT handoff on its recorded branch; defaults apply only to fresh tasks. Do not treat the latest tip alone as proof of a prior EXIT checkpoint.
+
 - Repository: `hajosattila/service.subtitles.supersubtitles`; checkpoint branch: `master`.
-- Pre-migration remote tip: `a224a1bda2eb833ee9a5f91880166f08029af8bb`. The workflow-only commit containing this section is the new checkpoint; resolve its full SHA from the live branch ref or the file history. Verify ancestry before resuming.
+- Verified pre-state-update checkpoint: `3817f35c3b52a3916a5e2546bd52a2784a2e276a`. Verify live ref and ancestry before resuming; the subsequent state-only commit extends this checkpoint.
 - Application version verified in the pre-migration remote source: `0.0.27`. No application changes, version bump, release, or acceptance decision are part of this migration.
 - Existing acceptance, pending work, and historical checks remain as documented below. This migration verifies repository metadata and documentation diffs only; no new application runtime, build, external sync, or deployment validation was performed.
 
