@@ -2,8 +2,10 @@
 
 ## Remote checkpoint and verification
 
+- Workflow: 1.2.1; remote ref: `refs/heads/feature/movie-support`. This documentation migration does not change implementation or acceptance status. Existing branch-specific status and pending work remain authoritative. Resume an explicit EXIT handoff on its recorded branch; defaults apply only to fresh tasks. Do not treat the latest tip alone as proof of a prior EXIT checkpoint.
+
 - Repository: `hajosattila/service.subtitles.supersubtitles`; checkpoint branch: `feature/movie-support`.
-- Pre-migration remote tip: `2b4dc84db3276a5c6d29a448b8ba5d1878b6efc3`. The workflow-only commit containing this section is the new checkpoint; resolve its full SHA from the live branch ref or the file history. Verify ancestry before resuming.
+- Verified pre-state-update checkpoint: `ca0f89b847136594776d3161ba5ccf2329385541`. Verify live ref and ancestry before resuming; the subsequent state-only commit extends this checkpoint.
 - Application version verified in the pre-migration remote source: `0.0.27`. No application changes, version bump, release, or acceptance decision are part of this migration.
 - Existing acceptance, pending work, and historical checks remain as documented below. This migration verifies repository metadata and documentation diffs only; no new application runtime, build, external sync, or deployment validation was performed.
 
