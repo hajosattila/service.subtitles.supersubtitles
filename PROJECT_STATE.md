@@ -1,12 +1,19 @@
 # Project state
 
+## Remote checkpoint and verification
+
+- Repository: `hajosattila/service.subtitles.supersubtitles`; checkpoint branch: `feature/movie-support`.
+- Pre-migration remote tip: `2b4dc84db3276a5c6d29a448b8ba5d1878b6efc3`. The workflow-only commit containing this section is the new checkpoint; resolve its full SHA from the live branch ref or the file history. Verify ancestry before resuming.
+- Application version verified in the pre-migration remote source: `0.0.27`. No application changes, version bump, release, or acceptance decision are part of this migration.
+- Existing acceptance, pending work, and historical checks remain as documented below. This migration verifies repository metadata and documentation diffs only; no new application runtime, build, external sync, or deployment validation was performed.
+
 ## Repository and delivery
 
 - Fork: `hajosattila/service.subtitles.supersubtitles`. Upstream: `fape/service.subtitles.supersubtitles`.
-- Development handoff branch: `feature/movie-support`. This branch carries the handoff document. For the reviewable implementation, use `pr/movie-support` on the fork.
+- Development handoff branch: `feature/movie-support`. This branch carries the owner-side workflow and handoff documents; the application remains at the upstream baseline. For the reviewable implementation, use `pr/movie-support` on the fork.
 - Implementation: `02eb2048cfc6e50de5ddc5e17dc9c2911d856cd1`, **Add movie subtitle search and download support**, based on upstream `a224a1bda2eb833ee9a5f91880166f08029af8bb`. The diff consists of `service.py` and two unittest files under `tests/`.
 - [Upstream pull request #13](https://github.com/fape/service.subtitles.supersubtitles/pull/13) is open against `master`. At handoff, GitHub reported a clean merge state and no review decision. Upstream review, merge, and any release decision remain pending. The add-on version is `0.0.27`.
-- The original development checkout also held uncommitted copies of the implementation and tests. At handoff they matched the PR commit byte for byte. A fresh checkout of the handoff branch gets the documentation and baseline code. Inspect the pushed PR branch for the feature.
+- The original development checkout also held uncommitted copies of the implementation and tests. At handoff they matched the PR commit byte for byte. A fresh checkout of the handoff branch gets the documentation and baseline code. The owner explicitly chose to leave the open PR branch unchanged by this workflow migration. Inspect the pushed PR branch for the feature.
 
 ## Implemented and verified
 
