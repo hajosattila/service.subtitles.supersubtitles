@@ -1,9 +1,9 @@
 # Project state
 
-## Workflow 1.2.2 checkpoint
+## Workflow 1.2.3 — checkpoint reference
 
 - Repository: `hajosattila/service.subtitles.supersubtitles`; state branch: `feature/movie-support`; remote ref: `refs/heads/feature/movie-support`.
-- Verified pre-migration remote tip: `67d2cbf811d8b5bca2755dc41e68a8f7e7efe8de`. This documentation-only commit extends that tip. Explicit EXIT checkpoints remain authoritative for RESUME; verify the live ref and ancestry.
+- Verified pre-1.2.2 migration remote tip: `67d2cbf811d8b5bca2755dc41e68a8f7e7efe8de`. The 1.2.2 documentation migration extended that tip. Explicit EXIT checkpoints remain authoritative for RESUME; verify the live ref and ancestry.
 - Earlier recorded checkpoint: `ca0f89b847136594776d3161ba5ccf2329385541`. Previously verified application version: `0.0.27`.
 - Implementation, versions, acceptance and pending work are unchanged. Only documentation and remote metadata are verified by this migration.
 
